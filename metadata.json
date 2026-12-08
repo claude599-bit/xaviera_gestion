@@ -1,0 +1,6 @@
+{
+  "name": "Xaviera Gestion",
+  "description": "Système intégré de gestion et de pilotage hôtelier de Xaviera Hôtel à Yaoundé — trois bâtiments, PMS, opérations, finance, stocks et reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

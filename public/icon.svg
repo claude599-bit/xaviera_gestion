@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#870B0B" />
+  <!-- 3 Stars (Charte Graphique 2025 p.5-6) -->
+  <g fill="#DE9433">
+    <polygon points="200,88 205,101 219,101 208,109 212,122 200,114 188,122 192,109 181,101 195,101" />
+    <polygon points="256,88 261,101 275,101 264,109 268,122 256,114 244,122 248,109 237,101 251,101" />
+    <polygon points="312,88 317,101 331,101 320,109 324,122 312,114 300,122 304,109 293,101 307,101" />
+    <!-- Geometric X Emblem with Central Diamond -->
+    <polygon points="154,148 198,148 256,246 234,284" />
+    <polygon points="358,148 314,148 256,246 278,284" />
+    <polygon points="222,148 290,148 256,206" />
+    <polygon points="154,412 198,412 256,314 234,276" />
+    <polygon points="358,412 314,412 256,314 278,276" />
+    <polygon points="222,412 290,412 256,354" />
+    <polygon points="256,256 278,280 256,304 234,280" />
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --xaviera-bordeaux: #870B0B;
+    --xaviera-bordeaux-dark: #680808;
+    --xaviera-gold: #DE9433;
+    --xaviera-gold-dark: #B9761F;
+    --xaviera-ivory: #FAF8F5;
+    --xaviera-surface: #FFFFFF;
+    --xaviera-ink: #1C1917;
+    --xaviera-muted: #57534E;
+    --xaviera-border: #E7E5E4;
+  }
+
+  html {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--xaviera-ink);
+    background-color: var(--xaviera-ivory);
+  }
+
+  body {
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.font-mono-tabular {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Motif officiel Xaviera (losanges et X géométriques subtils — Charte 2025 p.15) */
+.xaviera-motif-bg {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23870B0B' stroke-opacity='0.045' stroke-width='1.5'%3E%3Cpath d='M8 8 L24 32 L8 56 M24 8 L8 32 L24 56'/%3E%3Cpath d='M40 8 L56 32 L40 56 M56 8 L40 32 L56 56'/%3E%3Cpolygon points='16,28 20,32 16,36 12,32' fill='%23870B0B' fill-opacity='0.035' stroke='none'/%3E%3Cpolygon points='48,28 52,32 48,36 44,32' fill='%23870B0B' fill-opacity='0.035' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
